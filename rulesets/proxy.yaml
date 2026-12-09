@@ -53,8 +53,6 @@ rules:
   - type: DOMAIN-SUFFIX
     value: m.hkybqufgh.com
   - type: DOMAIN-SUFFIX
-    value: v.fengbao14.com
-  - type: DOMAIN-SUFFIX
     value: fengbao13.com
   - type: DOMAIN-SUFFIX
     value: xn--74qy8dk4drvg29x.com
