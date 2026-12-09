@@ -1,99 +1,99 @@
 {
   "generator": "SyncnextClash/tools/rules.py",
   "schema_version": 1,
-  "source_commit": "17c9c2b3d9efe0d0ed11efeac341a82479378e59",
+  "source_commit": "5a93fcf81b853314fe726eed195b32253cb1ed8c",
   "source_files": {
-    "rulesets/proxy.yaml": "4d34b9e532ef63649c84a07f3078a590a945fbb5d5076b42d91669b33179317b",
-    "rulesets/unbreak.yaml": "ac0c168dd367f7729e728278fb721f7087a6d238642696bfa8256daab2fe74dd"
+    "rulesets/proxy.yaml": "5a2d593ac799279c1864419f77d7e6136be4c178e3b53a6043cb9ae9755e2108",
+    "rulesets/unbreak.yaml": "3b03eb01de222e10569bb9610a033b37514e5c415714197739b3b711a2d8d32b"
   },
   "artifacts": {
     "Unbreak-classical.yaml": {
-      "records": 52,
-      "sha256": "6a8594d8300da0d6b8133cd435a937e584387fd9a8ddf3279a18e2cafc3f545c"
+      "records": 53,
+      "sha256": "68d42440b21b9832b6f00c7d7e7366a5e9b7f406e5750110e9ae75df1b6ebb06"
     },
     "loon/proxy.list": {
-      "records": 29,
-      "sha256": "2e25b2197961ec75d73263a56ab622fe6a538b537efda3200ceadd03ac624f1e"
+      "records": 28,
+      "sha256": "de2371028141666be2ccbc3d5cbbce51dcb8d5eba62a1d378cf4d0b729a4e421"
     },
     "loon/unbreak.list": {
-      "records": 52,
-      "sha256": "50aea978bdcf0f6ead75104adeb356d34ff3988c8d34d79da09eb625da08d2cb"
+      "records": 53,
+      "sha256": "5ce2e0d88bf29ccd77cbeacebfa3bee0fce601accfaab29e521638b517a00144"
     },
     "mihomo/Unbreak-classical.yaml": {
-      "records": 52,
-      "sha256": "6a8594d8300da0d6b8133cd435a937e584387fd9a8ddf3279a18e2cafc3f545c"
+      "records": 53,
+      "sha256": "68d42440b21b9832b6f00c7d7e7366a5e9b7f406e5750110e9ae75df1b6ebb06"
     },
     "mihomo/proxy-classical.yaml": {
-      "records": 29,
-      "sha256": "be83e0c9af1d70889e76de7d09e9d5cb25330b1239d427877fb1b92400f0b3c6"
+      "records": 28,
+      "sha256": "e46afbd752c25f018b35c869aa94cdf0f3a96c03f3b51119e3fcac1bc5554ec5"
     },
     "passwall/direct_host": {
-      "records": 189,
-      "sha256": "4e16fb74579f21f26038ddb3d321086ef97dc85691145b5859f46c65975f17ec"
+      "records": 190,
+      "sha256": "c2de3a068be9405bd3a25f2e4537b597488231b9f585125717e527e88dfeb6ad"
     },
     "passwall/direct_ip": {
       "records": 3,
       "sha256": "30f9645f1f40a9615e1ed7cba8205845c7b57df6433105e13ead8dcd4a74d278"
     },
     "passwall/proxy_host": {
-      "records": 29,
-      "sha256": "a03a7465ac08a489a7caa71fa21923d05f4223f829809fedb5adfb78a9e793d8"
+      "records": 28,
+      "sha256": "5420bdb0aa56b44b82091d2adccc1c482fe05ea9ef5bfaeac5089ac328d732fb"
     },
     "passwall/proxy_ip": {
       "records": 0,
       "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
     },
     "proxy-classical.yaml": {
-      "records": 29,
-      "sha256": "be83e0c9af1d70889e76de7d09e9d5cb25330b1239d427877fb1b92400f0b3c6"
+      "records": 28,
+      "sha256": "e46afbd752c25f018b35c869aa94cdf0f3a96c03f3b51119e3fcac1bc5554ec5"
     },
     "quantumult-x/proxy.list": {
-      "records": 29,
-      "sha256": "8fd608d52d0fd92444aaa77eddc74c803cecba77aa621a84347cd5e370a29a41"
+      "records": 28,
+      "sha256": "7a14132ccd45447c8a17333b25b48bc917b3ce5e830bfcb2b67ffa1f3757bb79"
     },
     "quantumult-x/unbreak.list": {
-      "records": 52,
-      "sha256": "195365a302f184e6e4a23925e47a31ebb4e5aa722b5176389680aaac54c212eb"
+      "records": 53,
+      "sha256": "dc976c218e822e830c986b18eb2fbd39312adbccb6e0e3e916c8b13e52c2ee7a"
     },
     "shadowrocket/proxy.list": {
-      "records": 29,
-      "sha256": "2e25b2197961ec75d73263a56ab622fe6a538b537efda3200ceadd03ac624f1e"
+      "records": 28,
+      "sha256": "de2371028141666be2ccbc3d5cbbce51dcb8d5eba62a1d378cf4d0b729a4e421"
     },
     "shadowrocket/unbreak.list": {
-      "records": 52,
-      "sha256": "50aea978bdcf0f6ead75104adeb356d34ff3988c8d34d79da09eb625da08d2cb"
+      "records": 53,
+      "sha256": "5ce2e0d88bf29ccd77cbeacebfa3bee0fce601accfaab29e521638b517a00144"
     },
     "sing-box/proxy.json": {
-      "records": 29,
-      "sha256": "47c8937cd84633d5c187255c137a8740c132f99bb3fa7853035d775c886c184a"
+      "records": 28,
+      "sha256": "0c40c53a939151c49049f7f7d1d7c763cb056d541a9cd32a468970dfd0048e9b"
     },
     "sing-box/proxy.srs": {
-      "records": 29,
-      "sha256": "090be8ba118e2169f143cab68c54e128634eff263a49fe33048943a5cebed3b9"
+      "records": 28,
+      "sha256": "33553d06d4f737bbcbc3b95f375cbee55df6443c393c396932d3201d409afaab"
     },
     "sing-box/unbreak.json": {
-      "records": 52,
-      "sha256": "2b2c35f4672b05943afd328379987f3a336860ff4d3410249cb70644bac361b2"
+      "records": 53,
+      "sha256": "993a5c8443bfcd2b64d9904b9a4b08d90b4aa33920fd53684648c1b5fd7c88d4"
     },
     "sing-box/unbreak.srs": {
-      "records": 52,
-      "sha256": "ec0fc8a153aa95ce1402011e3a94a618914f991e551a0be5e8905feb01411502"
+      "records": 53,
+      "sha256": "efc2cb76785c94afffd9969c8c252ff2120d65c43a6baab70e4b0c5c7c955fae"
     },
     "stash/Unbreak-classical.yaml": {
-      "records": 52,
-      "sha256": "6a8594d8300da0d6b8133cd435a937e584387fd9a8ddf3279a18e2cafc3f545c"
+      "records": 53,
+      "sha256": "68d42440b21b9832b6f00c7d7e7366a5e9b7f406e5750110e9ae75df1b6ebb06"
     },
     "stash/proxy-classical.yaml": {
-      "records": 29,
-      "sha256": "be83e0c9af1d70889e76de7d09e9d5cb25330b1239d427877fb1b92400f0b3c6"
+      "records": 28,
+      "sha256": "e46afbd752c25f018b35c869aa94cdf0f3a96c03f3b51119e3fcac1bc5554ec5"
     },
     "surge/proxy.list": {
-      "records": 29,
-      "sha256": "2e25b2197961ec75d73263a56ab622fe6a538b537efda3200ceadd03ac624f1e"
+      "records": 28,
+      "sha256": "de2371028141666be2ccbc3d5cbbce51dcb8d5eba62a1d378cf4d0b729a4e421"
     },
     "surge/unbreak.list": {
-      "records": 52,
-      "sha256": "50aea978bdcf0f6ead75104adeb356d34ff3988c8d34d79da09eb625da08d2cb"
+      "records": 53,
+      "sha256": "5ce2e0d88bf29ccd77cbeacebfa3bee0fce601accfaab29e521638b517a00144"
     }
   }
 }
