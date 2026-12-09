@@ -7,6 +7,8 @@ rules:
   - type: DOMAIN-SUFFIX
     value: mddcloud.com.cn
   - type: DOMAIN-SUFFIX
+    value: ddys.app
+  - type: DOMAIN-SUFFIX
     value: ddys.info
   - type: DOMAIN-SUFFIX
     value: ddys.wiki

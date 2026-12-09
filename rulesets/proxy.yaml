@@ -47,8 +47,6 @@ rules:
   - type: DOMAIN-SUFFIX
     value: thanju.com
   - type: DOMAIN-SUFFIX
-    value: ddys.app
-  - type: DOMAIN-SUFFIX
     value: xlys02.com
   - type: DOMAIN-SUFFIX
     value: workers.dev
