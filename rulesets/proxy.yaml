@@ -58,3 +58,5 @@ rules:
     value: xn--74qy8dk4drvg29x.com
   - type: DOMAIN-SUFFIX
     value: xn--rhqp87dfoiv9a830g.com
+  - type: DOMAIN-SUFFIX
+    value: svip.czzyplay.com
