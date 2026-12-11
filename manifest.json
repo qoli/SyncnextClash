@@ -1,9 +1,9 @@
 {
   "generator": "SyncnextClash/tools/rules.py",
   "schema_version": 1,
-  "source_commit": "5a93fcf81b853314fe726eed195b32253cb1ed8c",
+  "source_commit": "5e3031aa215f8771fc3dd196d9800583d61dc087",
   "source_files": {
-    "rulesets/proxy.yaml": "5a2d593ac799279c1864419f77d7e6136be4c178e3b53a6043cb9ae9755e2108",
+    "rulesets/proxy.yaml": "80c0760fbb264220cd390b4199dcd6f13125db66a2493568d8077ff20a6dff3f",
     "rulesets/unbreak.yaml": "3b03eb01de222e10569bb9610a033b37514e5c415714197739b3b711a2d8d32b"
   },
   "artifacts": {
@@ -12,8 +12,8 @@
       "sha256": "68d42440b21b9832b6f00c7d7e7366a5e9b7f406e5750110e9ae75df1b6ebb06"
     },
     "loon/proxy.list": {
-      "records": 28,
-      "sha256": "de2371028141666be2ccbc3d5cbbce51dcb8d5eba62a1d378cf4d0b729a4e421"
+      "records": 29,
+      "sha256": "bc81ada234c275aaf67e1d896ec3344cc3d209fe164df5e0a19a0a14e545333c"
     },
     "loon/unbreak.list": {
       "records": 53,
@@ -24,8 +24,8 @@
       "sha256": "68d42440b21b9832b6f00c7d7e7366a5e9b7f406e5750110e9ae75df1b6ebb06"
     },
     "mihomo/proxy-classical.yaml": {
-      "records": 28,
-      "sha256": "e46afbd752c25f018b35c869aa94cdf0f3a96c03f3b51119e3fcac1bc5554ec5"
+      "records": 29,
+      "sha256": "059f20e2f77c3520254df4fc1454d0344f47addbc2f654c5b1e305bb1edd493b"
     },
     "passwall/direct_host": {
       "records": 190,
@@ -36,40 +36,40 @@
       "sha256": "30f9645f1f40a9615e1ed7cba8205845c7b57df6433105e13ead8dcd4a74d278"
     },
     "passwall/proxy_host": {
-      "records": 28,
-      "sha256": "5420bdb0aa56b44b82091d2adccc1c482fe05ea9ef5bfaeac5089ac328d732fb"
+      "records": 29,
+      "sha256": "8adcb85eba3b12e2f584e92d336e2cd108bc46a79090809a7dd927ba6c3a6dce"
     },
     "passwall/proxy_ip": {
       "records": 0,
       "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
     },
     "proxy-classical.yaml": {
-      "records": 28,
-      "sha256": "e46afbd752c25f018b35c869aa94cdf0f3a96c03f3b51119e3fcac1bc5554ec5"
+      "records": 29,
+      "sha256": "059f20e2f77c3520254df4fc1454d0344f47addbc2f654c5b1e305bb1edd493b"
     },
     "quantumult-x/proxy.list": {
-      "records": 28,
-      "sha256": "7a14132ccd45447c8a17333b25b48bc917b3ce5e830bfcb2b67ffa1f3757bb79"
+      "records": 29,
+      "sha256": "8750bfb062946c671e681631bd46e484aa8f243c7ff7e7ad69302f1fdeb63955"
     },
     "quantumult-x/unbreak.list": {
       "records": 53,
       "sha256": "dc976c218e822e830c986b18eb2fbd39312adbccb6e0e3e916c8b13e52c2ee7a"
     },
     "shadowrocket/proxy.list": {
-      "records": 28,
-      "sha256": "de2371028141666be2ccbc3d5cbbce51dcb8d5eba62a1d378cf4d0b729a4e421"
+      "records": 29,
+      "sha256": "bc81ada234c275aaf67e1d896ec3344cc3d209fe164df5e0a19a0a14e545333c"
     },
     "shadowrocket/unbreak.list": {
       "records": 53,
       "sha256": "5ce2e0d88bf29ccd77cbeacebfa3bee0fce601accfaab29e521638b517a00144"
     },
     "sing-box/proxy.json": {
-      "records": 28,
-      "sha256": "0c40c53a939151c49049f7f7d1d7c763cb056d541a9cd32a468970dfd0048e9b"
+      "records": 29,
+      "sha256": "6308ce7ea314f6ea98c42c3e0e9ceb36e6749029b1b7505aec68f0060997b0bc"
     },
     "sing-box/proxy.srs": {
-      "records": 28,
-      "sha256": "33553d06d4f737bbcbc3b95f375cbee55df6443c393c396932d3201d409afaab"
+      "records": 29,
+      "sha256": "23f19ad5ddd4f8248f9b18c373902cca2db0b2f714801e3ff543229aa2095865"
     },
     "sing-box/unbreak.json": {
       "records": 53,
@@ -84,12 +84,12 @@
       "sha256": "68d42440b21b9832b6f00c7d7e7366a5e9b7f406e5750110e9ae75df1b6ebb06"
     },
     "stash/proxy-classical.yaml": {
-      "records": 28,
-      "sha256": "e46afbd752c25f018b35c869aa94cdf0f3a96c03f3b51119e3fcac1bc5554ec5"
+      "records": 29,
+      "sha256": "059f20e2f77c3520254df4fc1454d0344f47addbc2f654c5b1e305bb1edd493b"
     },
     "surge/proxy.list": {
-      "records": 28,
-      "sha256": "de2371028141666be2ccbc3d5cbbce51dcb8d5eba62a1d378cf4d0b729a4e421"
+      "records": 29,
+      "sha256": "bc81ada234c275aaf67e1d896ec3344cc3d209fe164df5e0a19a0a14e545333c"
     },
     "surge/unbreak.list": {
       "records": 53,
