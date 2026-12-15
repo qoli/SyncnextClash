@@ -60,3 +60,5 @@ rules:
     value: xn--rhqp87dfoiv9a830g.com
   - type: DOMAIN-SUFFIX
     value: svip.czzyplay.com
+  - type: DOMAIN-SUFFIX
+    value: gimyai.tw
